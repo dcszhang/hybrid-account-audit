@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "HybridAudit: Four-Dimensional Measurement Audit Toolkit for Stablecoin Activity Under Hybrid Accounts"
+message: "If you use this toolkit or replication materials, please cite the accompanying Computer Networks manuscript."
+type: software
+authors:
+  - family-names: "Sheng"
+    given-names: "Zhang"
+    orcid: "https://orcid.org/0009-0006-5905-7230"
+    affiliation: "School of Information Engineering, Shaoxing Vocational & Technical College"
+    email: "dcszhang@foxmail.com"
+  - family-names: "Chen"
+    given-names: "Benrui"
+    affiliation: "School of Information Engineering, Shaoxing Vocational & Technical College"
+  - family-names: "Zhu"
+    given-names: "Shengrong"
+    affiliation: "School of Information Engineering, Shaoxing Vocational & Technical College"
+  - family-names: "Huang"
+    given-names: "Yiran"
+    affiliation: "School of Information Engineering, Shaoxing Vocational & Technical College"
+  - family-names: "Duan"
+    given-names: "Shengchen"
+    affiliation: "Singapore Management University"
+    email: "sc.duan.2024@phdcs.smu.edu.sg"
+  - family-names: "Wang"
+    given-names: "Shen"
+    affiliation: "City University of Hong Kong"
+    email: "shenwang918@gmail.com"
+repository-code: "https://github.com/dcszhang/hybrid-account-audit"
+license: MIT
+keywords:
+  - ethereum
+  - stablecoins
+  - eip-7702
+  - hybrid-accounts
+  - network-measurement
+  - out-of-time-validation
