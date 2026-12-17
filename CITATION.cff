@@ -25,6 +25,10 @@ authors:
     given-names: "Shen"
     affiliation: "City University of Hong Kong"
     email: "shenwang918@gmail.com"
+  - family-names: "Fu"
+    given-names: "Bin"
+    affiliation: "School of Information Engineering, Shaoxing Vocational & Technical College"
+    email: "fub@sxvtc.com"
 repository-code: "https://github.com/dcszhang/hybrid-account-audit"
 license: MIT
 keywords:

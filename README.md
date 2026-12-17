@@ -5,7 +5,7 @@
 Accompanying open-source toolkit for the manuscript:
 
 > *Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum*  
-> Zhang Sheng\*, Benrui Chen, Shengrong Zhu, Yiran Huang, Shengchen Duan, and Shen Wang
+> Zhang Sheng\*, Benrui Chen, Shengrong Zhu, Yiran Huang, Shengchen Duan, Shen Wang, and Bin Fu\*
 
 ---
 
